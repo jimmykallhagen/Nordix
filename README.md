@@ -137,6 +137,8 @@ For more info about Noctalia and Umbriel:
 ---
 ![](screenshots/menu3.png)
 ---
+![](screenshots/layout-scrolling.png)
+---
 ![](screenshots/layout.png)
 ---
 ![](screenshots/term.png)
