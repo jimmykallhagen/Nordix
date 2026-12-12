@@ -153,6 +153,8 @@ For more info about Noctalia and Umbriel:
 ---
 ![](screenshots/app-store.png)
 ---
+![](screenshots/zfs.png)
+---
 ![](screenshots/zfs-monitor.png)
 ---
 
